@@ -3,8 +3,8 @@ from telegram import Update
 from telegram.ext import Application, MessageHandler, CommandHandler, ContextTypes, filters
 from openai import AsyncOpenAI
 
-TELEGRAM_TOKEN = "нет"
-OPENAI_API_KEY = "нет"
+TELEGRAM_TOKEN = "YOUR_TELEGRAM_TOKEN"
+OPENAI_API_KEY = "YOUR_OPENAI_KEY"
 
 openai_client = AsyncOpenAI(api_key=OPENAI_API_KEY)
 
