@@ -1,10 +1,10 @@
-import asyncio
+import os
 from telegram import Update
 from telegram.ext import Application, MessageHandler, CommandHandler, ContextTypes, filters
 from openai import AsyncOpenAI
 
-TELEGRAM_TOKEN = "YOUR_TELEGRAM_TOKEN"
-OPENAI_API_KEY = "YOUR_OPENAI_KEY"
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
 
 openai_client = AsyncOpenAI(api_key=OPENAI_API_KEY)
 
